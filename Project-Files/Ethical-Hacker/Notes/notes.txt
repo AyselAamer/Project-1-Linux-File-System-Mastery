@@ -1,0 +1,4 @@
+Project: Linux File System Mastery
+Student: Aysel Aamer
+
+Today I learned how Linux organizes files
